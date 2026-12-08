@@ -1,0 +1,59 @@
+{
+  "protocol": "MoonLend",
+  "chain": "BSC",
+  "collateral_token": "MOON",
+  "debt_token": "USDT",
+  "score": 5,
+  "verdict": "ACT NOW",
+  "health_factor": 0.8333,
+  "projected_health_factor": 0.6667,
+  "health_factor_after_interest": 0.7501,
+  "ltv_pct": 90.0,
+  "liquidation_threshold_pct": 75.0,
+  "collateral_drop_to_liquidation_pct": -20.0,
+  "annual_net_carry_usd": -2025.0,
+  "horizon_net_carry_usd": -499.32,
+  "hard_blockers": [
+    "Health factor 0.83 is at or below 1.00 \u2014 the position is already liquidatable.",
+    "Oracle price is 180 minutes old (> 60) \u2014 the shown health factor may not be the one liquidation uses."
+  ],
+  "flags": [
+    {
+      "code": "health_critical",
+      "deduction": 35,
+      "message": "Health factor 0.83 \u2014 one small dip liquidates."
+    },
+    {
+      "code": "negative_carry",
+      "deduction": 10,
+      "message": "Negative carry: supply earns $0.00/yr but debt costs $2,025.00/yr (net $-2,025.00/yr)."
+    },
+    {
+      "code": "borrow_apr_high",
+      "deduction": 10,
+      "message": "Borrow APR 45% is high."
+    },
+    {
+      "code": "volatile_collateral",
+      "deduction": 5,
+      "message": "Volatile collateral: health factor moves with price."
+    },
+    {
+      "code": "unaudited",
+      "deduction": 15,
+      "message": "Protocol/venue not audited."
+    },
+    {
+      "code": "penalty_high",
+      "deduction": 10,
+      "message": "Liquidation penalty 15% is steep."
+    },
+    {
+      "code": "cannot_top_up",
+      "deduction": 10,
+      "message": "No spare funds to top up collateral in a dip."
+    }
+  ],
+  "green_flags": [],
+  "unknown_facts": []
+}

@@ -1,0 +1,24 @@
+{
+  "protocol": "ExampleLend",
+  "chain": "BSC",
+  "collateral_token": "USDC",
+  "debt_token": "USDT",
+  "score": 100,
+  "verdict": "SAFE",
+  "health_factor": 2.125,
+  "projected_health_factor": 2.125,
+  "health_factor_after_interest": 2.0639,
+  "ltv_pct": 40.0,
+  "liquidation_threshold_pct": 85.0,
+  "collateral_drop_to_liquidation_pct": 52.94,
+  "annual_net_carry_usd": 160.0,
+  "horizon_net_carry_usd": 78.9,
+  "hard_blockers": [],
+  "flags": [],
+  "green_flags": [
+    "Health factor 2.12 (>= 2.00).",
+    "Collateral can fall 52.9% before liquidation.",
+    "Positive carry $160.00/yr."
+  ],
+  "unknown_facts": []
+}

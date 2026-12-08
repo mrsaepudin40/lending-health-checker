@@ -1,0 +1,18 @@
+{
+    "audited": true,
+    "borrow_apr_pct": 6,
+    "can_top_up": true,
+    "chain": "BSC",
+    "collateral_token": "USDC",
+    "collateral_type": "stable",
+    "collateral_usd": 10000,
+    "debt_token": "USDT",
+    "debt_usd": 4000,
+    "expected_collateral_price_change_pct": 0,
+    "horizon_days": 180,
+    "liquidation_penalty_pct": 5,
+    "liquidation_threshold_pct": 85,
+    "oracle_age_minutes": 2,
+    "protocol": "ExampleLend",
+    "supply_apr_pct": 4
+}

@@ -1,0 +1,18 @@
+{
+    "audited": true,
+    "borrow_apr_pct": 9,
+    "can_top_up": true,
+    "chain": "BSC",
+    "collateral_token": "BNB",
+    "collateral_type": "volatile",
+    "collateral_usd": 10000,
+    "debt_token": "USDT",
+    "debt_usd": 6000,
+    "expected_collateral_price_change_pct": -10,
+    "horizon_days": 180,
+    "liquidation_penalty_pct": 5,
+    "liquidation_threshold_pct": 80,
+    "oracle_age_minutes": 5,
+    "protocol": "ExampleLend",
+    "supply_apr_pct": 2
+}

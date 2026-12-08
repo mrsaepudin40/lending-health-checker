@@ -1,0 +1,18 @@
+{
+    "audited": false,
+    "borrow_apr_pct": 45,
+    "can_top_up": false,
+    "chain": "BSC",
+    "collateral_token": "MOON",
+    "collateral_type": "volatile",
+    "collateral_usd": 5000,
+    "debt_token": "USDT",
+    "debt_usd": 4500,
+    "expected_collateral_price_change_pct": -20,
+    "horizon_days": 90,
+    "liquidation_penalty_pct": 15,
+    "liquidation_threshold_pct": 75,
+    "oracle_age_minutes": 180,
+    "protocol": "MoonLend",
+    "supply_apr_pct": 0
+}

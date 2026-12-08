@@ -1,0 +1,43 @@
+{
+  "protocol": "ExampleLend",
+  "chain": "BSC",
+  "collateral_token": "BNB",
+  "debt_token": "USDT",
+  "score": 65,
+  "verdict": "WATCH",
+  "health_factor": 1.3333,
+  "projected_health_factor": 1.2,
+  "health_factor_after_interest": 1.2767,
+  "ltv_pct": 60.0,
+  "liquidation_threshold_pct": 80.0,
+  "collateral_drop_to_liquidation_pct": 25.0,
+  "annual_net_carry_usd": -340.0,
+  "horizon_net_carry_usd": -167.67,
+  "hard_blockers": [],
+  "flags": [
+    {
+      "code": "health_moderate",
+      "deduction": 15,
+      "message": "Health factor 1.33 \u2014 moderate buffer."
+    },
+    {
+      "code": "projected_health_thin",
+      "deduction": 5,
+      "message": "Projected health factor 1.20 at the expected move."
+    },
+    {
+      "code": "negative_carry",
+      "deduction": 10,
+      "message": "Negative carry: supply earns $200.00/yr but debt costs $540.00/yr (net $-340.00/yr)."
+    },
+    {
+      "code": "volatile_collateral",
+      "deduction": 5,
+      "message": "Volatile collateral: health factor moves with price."
+    }
+  ],
+  "green_flags": [
+    "Collateral can fall 25.0% before liquidation."
+  ],
+  "unknown_facts": []
+}
